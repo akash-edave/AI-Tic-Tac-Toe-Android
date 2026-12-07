@@ -20,6 +20,7 @@ An interactive Android game where players compete against an AI opponent.
 ![Draw](screenshots/draw.png)
 
 ## ✨ Features
+
 - Human vs AI gameplay
 - Easy, Medium and Hard difficulty levels
 - Interactive 3×3 game board
@@ -28,12 +29,14 @@ An interactive Android game where players compete against an AI opponent.
 - New Game and Replay options
 
 ## 🛠️ Technologies Used
+
 - Kotlin
 - Jetpack Compose
 - Material 3
 - Android Studio
 
 ## 👨‍💻 Developer
+
 Akash Edave
 
 GitHub: https://github.com/akash-edave
