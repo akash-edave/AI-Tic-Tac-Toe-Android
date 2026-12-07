@@ -35,4 +35,5 @@ An interactive Android game where players compete against an AI opponent.
 
 ## 👨‍💻 Developer
 Akash Edave
+
 GitHub: https://github.com/akash-edave
